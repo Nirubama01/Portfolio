@@ -4,6 +4,7 @@ import project2Img from '../Project2.png'
 import project3Img from '../Project3.png'
 import project4Img from '../Project4.png'
 import project5Img from '../Project5.png'
+import project6Img from '../Project6.png'
 import { useEffect } from 'react'
 
 const ProjectsComponent = () => {
@@ -13,7 +14,8 @@ const ProjectsComponent = () => {
     project2Img,
     project3Img,
     project4Img,
-    project5Img
+    project5Img,
+    project6Img
   ];
   const fetchProjects=async()=>{
     try{
